@@ -1,1 +1,3 @@
 My first project
+print("hello")
+print("hi")
